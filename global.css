@@ -1,0 +1,33 @@
+:root{
+    --background-col: #282828;
+    --light-green: #000000a2;
+    --light-salad: #ffb7e1;
+    --pink: #FF0064;
+    --orange:#ff6600;
+}
+
+body{
+    background-color: var(--background-col);
+}
+
+html {
+    scroll-behavior:smooth;
+}
+
+a{
+    color:currentColor;
+    cursor: pointer;
+}
+
+body::-webkit-scrollbar{
+    width:5px;
+}
+
+body::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.497); /* Цвет дорожки */
+}
+
+body::-webkit-scrollbar-thumb {
+  background-color: var(--pink);
+  border-radius: 20px;
+}
